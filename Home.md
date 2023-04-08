@@ -1,7 +1,6 @@
-
 HomeLinuxnetstat 檢查不尋常連線
-netstat 檢查不尋常連線 Sam Tang  06 January 2015  Linux  No Comments
 
+netstat 檢查不尋常連線
  
 netstat 是一個十分好用的網絡管理工具，而其中一個用途是查看不尋常連線，例如當一個 IP 發送大量連線到伺服器，那麼伺服器很大機會是否遭受 DoS 或 DDoS 攻擊。
 
