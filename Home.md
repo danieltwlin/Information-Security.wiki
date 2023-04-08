@@ -16,8 +16,9 @@ netstat -an | grep :80 | sort
 netstat -an | findstr 80 | sort
 ```
 
-列出主機上有多少個 SYNC_REC，一般上這個數字應該相當低:
-
+* 列出主機上有多少個 SYNC_REC，一般上這個數字應該相當低:
+```
 netstat -n -p|grep SYN_REC | wc -l
 
 netstat -n -p|grep SYN_REC | wc -l
+```
