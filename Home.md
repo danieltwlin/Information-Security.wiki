@@ -16,7 +16,7 @@
 
 接著我們來查一下這人到底是誰？
 進入台灣網路資訊中心的網頁
-http://www.whois.twnic.net.tw/
+https://www.twnic.tw/whois_n.php
 輸入剛剛那個ip查詢一下，相關資料就出來了！
 
 ```
