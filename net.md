@@ -10,3 +10,5 @@ http://netman123.cn/solution/20160519103108.shtml
 2.需要解决UDP出现的数据传输不稳定问题。
 
 ```
+
+![](http://netman123.cn/Public/attached/image/20160519/20160519103135_22019.png)
