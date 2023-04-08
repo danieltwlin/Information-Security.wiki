@@ -7,31 +7,6 @@
 ```
 如果已經確定自己的電腦被監控了，那應該怎樣去解決這個問題呢？
 1 打開“開始”功能表中的“執行”程式，然後輸入 services.msc 命令，按“確定”，就能打開系統服務編輯器。
-
-目錄
-
-[一、電腦被監控的後果](https://www.reneelab.net/computer-is-monitored.html#_Toc17708685)
-
-[二、如何檢測電腦是否被監控](https://www.reneelab.net/computer-is-monitored.html#_Toc17708686)
-
-[三、如何解決電腦被監控的問題](https://www.reneelab.net/computer-is-monitored.html#_Toc17708687)
-
-[四、使用Renee SecureSilo保護重要檔案資訊](https://www.reneelab.net/computer-is-monitored.html#_Toc17708688)
-
-[五、總結](https://www.reneelab.net/computer-is-monitored.html#_Toc17708689)
-
-一、電腦被監控的後果
-如果電腦被遠端監控了，那麼在對方的電腦中，可以清楚地看到被監控者電腦桌面上的所有畫面，而且還能對其進行操作，查看檔案，監控者甚至可以進行影片監控，用戶攝像頭前的狀況會被看得一清二楚。
-二、如何檢測電腦是否被監控
-如果您已經好像被電腦監控了，那應該怎麼做才能檢測呢？下面將會有詳細的檢測過程能幫到您。
-1打開“開始”功能表中的“執行”程式，然後輸入CMD命令，按“確定”，就能打開命令執行介面。
-2在命令執行介面，先輸入ipconfig，然後回車，找到自己的電腦的IP地址。
-3在鍵盤按CTRL+C，輸入命令netstat -an ，看看有沒有對應自己電腦主機的IP，如果有連接在自己電腦上的IP，那麼說明你的電腦可能已被監控。
-三、如何解決電腦被監控的問題
-如果已經確定自己的電腦被監控了，那應該怎樣去解決這個問題呢？
-
-1打開“開始”功能表中的“執行”程式，然後輸入services.msc命令，按“確定”，就能打開系統服務編輯器。
-
 2進入系統系統服務編輯器視窗後，拖動右側捲軸，找到“Remote Desktop Configuration”，找到後按兩下，打開內容視窗。
 ```
 
