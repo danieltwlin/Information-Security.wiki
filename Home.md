@@ -1,11 +1,8 @@
 ### 檢查不尋常連線  [#](https://www.ltsplus.com/linux/netstat-check-connections)
-```
 netstat 是一個十分好用的網絡管理工具，而其中一個用途是查看不尋常連線，
 例如當一個 IP 發送大量連線到伺服器，那麼伺服器很大機會是否遭受 DoS 或 DDoS 攻擊。
 
 以下是一些實用的 netstat 語法，可以檢查主機的連線數量：
-```
-
 
 * 顯示主機上所有已建立的連線:
 ```
