@@ -11,7 +11,7 @@ http://netman123.cn/solution/20160519103108.shtml
 
 ```
 
-![](http://netman123.cn/Public/attached/image/20160519/20160519103135_22019.png)
+![](https://github.com/danieltwlin/Information-Security/blob/main/net/net_NAT.png?raw=true)
 
 
 假设一台在NAT211.133.*后的192.168.1.77:8000要向NAT211.134.*后的192.168.1.88:9000发送数据，假设你向内网穿透 211.134.*这个IP地址的9000端口直接发送数据包，则数据包在到达NAT211.134.*之后，会被当做无效非法的数据包被丢弃，**NAT在此时相当于一个防火墙，会对没有建立起有效SESSION的数据包进行拒绝转递。**
