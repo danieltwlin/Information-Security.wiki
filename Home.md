@@ -12,6 +12,8 @@ netstat -na
 * 顯示所有 port 80 的連線，並把結果排序:
 ```
 netstat -an | grep :80 | sort
+
+netstat -an | findstr 80
 ```
 
 列出主機上有多少個 SYNC_REC，一般上這個數字應該相當低:
