@@ -7,7 +7,7 @@
 ```
 如果已經確定自己的電腦被監控了，那應該怎樣去解決這個問題呢？
 1 打開“開始”功能表中的“執行”程式，然後輸入 services.msc 命令，按“確定”，就能打開系統服務編輯器。
-2 進入系統系統服務編輯器視窗後，拖動右側捲軸，找到“Remote Desktop Configuration”，找到後按兩下，打開內容視窗。
+2 進入系統系統服務編輯器視窗後，拖動右側捲軸，找到 “Remote Desktop Configuration”，找到後按兩下，打開內容視窗。
 ```
 
 ### 檢查不尋常連線  [#](https://www.ltsplus.com/linux/netstat-check-connections)
