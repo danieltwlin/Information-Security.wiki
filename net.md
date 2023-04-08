@@ -20,4 +20,4 @@ http://netman123.cn/solution/20160519103108.shtml
 首先我们要认识NAT设备，NAT英文全拼是Network Address Translator(网络地址转换器)，说白了就是**凡是经过NAT发出去的数据包，都会通过一定的端口转换(而非使用原端口)再发出去，也就是说内网和外网之间的通信不是直接由内网机器与外网NAT进行，而是利用内网对外网的NAT建立起SESSION与外网NAT的SESSION进行**。
 
 
-根据SESSION的不同，NAT主要分成两种：SymmetricNAPT以及CONE NAPT。简单的说，Symmetric NAPT是属于动态端口映射的NAT，而CONE NAPT是属于静态端口映射的NAT。而市场上目前大多属于后者，CONE的意思就是一个端口可以对外部多台NAT设备通信。这个也正是我们做点对点穿透的基本，是我们所希望的，否则现在的大部分点对点软件将无法正常使用。
+**根据SESSION的不同，NAT主要分成两种：SymmetricNAPT以及CONE NAPT。简单的说，Symmetric NAPT是属于动态端口映射的NAT，而CONE NAPT是属于静态端口映射的NAT。而市场上目前大多属于后者，CONE的意思就是一个端口可以对外部多台NAT设备通信。这个也正是我们做点对点穿透的基本**，是我们所希望的，否则现在的大部分点对点软件将无法正常使用。
