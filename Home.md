@@ -1,3 +1,10 @@
+# 在鍵盤按CTRL+C，輸入命令netstat -an ，看看有沒有對應自己電腦主機的IP，如果有連接在自己電腦上的IP，那麼說明你的電腦可能已被監控。
+```
+
+
+```
+
+
 ### 檢查不尋常連線  [#](https://www.ltsplus.com/linux/netstat-check-connections)
 netstat 是一個十分好用的網絡管理工具，而其中一個用途是查看不尋常連線，
 例如當一個 IP 發送大量連線到伺服器，那麼伺服器很大機會是否遭受 DoS 或 DDoS 攻擊。
