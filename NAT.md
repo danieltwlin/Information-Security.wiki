@@ -1,5 +1,6 @@
 [網路通訊](https://www.stockfeel.com.tw/category/allpost/internet-communication/)
-NAT 伺服器是什麼？如何運用？
+
+## NAT 伺服器是什麼？如何運用？
 
  
 網路[ 位址 ](https://www.stockfeel.com.tw/isearch/?query=%E4%BD%8D%E5%9D%80&utm_source=article_keyword&from_post_id=80635)轉譯（Network Address Translation, [NAT ](https://www.stockfeel.com.tw/isearch/?query=NAT&utm_source=article_keyword&from_post_id=80635)）可以改變[ 封包 ](https://www.stockfeel.com.tw/isearch/?query=%E5%B0%81%E5%8C%85&utm_source=article_keyword&from_post_id=80635)的傳送端 IP 位址與接收端 IP 位址，減少真實 IP 的使用量，也可以將私有 IP（內部 IP）改變成真實 IP（外部 IP）再傳送到網際網路，只需要向網際網路服務供應商，例如：中華電信（2412-TW）申請一個真實 IP，就可以將公司內部所有的電腦連接到網際網路了，因此 NAT [伺服器 ](https://www.stockfeel.com.tw/isearch/?query=%E4%BC%BA%E6%9C%8D%E5%99%A8&utm_source=article_keyword&from_post_id=80635)是最重要的[ 防火牆 ](https://www.stockfeel.com.tw/isearch/?query=%E9%98%B2%E7%81%AB%E7%89%86&utm_source=article_keyword&from_post_id=80635)成員，也是一種「封包過濾器（Packet filter）」。
