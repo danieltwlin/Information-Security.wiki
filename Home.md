@@ -20,5 +20,4 @@ netstat -an | findstr 80 | sort
 ```
 netstat -n -p|grep SYN_REC | wc -l
 
-netstat -n -p|grep SYN_REC | wc -l
 ```
